@@ -1,0 +1,36 @@
+body {
+    background-color: #f2f6ff;
+    font-family: Arial, sans-serif;
+}
+
+/* Fade-in animation */
+.about-box, .welcome-box {
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+}
+
+.fade-in {
+    opacity: 1;
+}
+
+/* welcome box */
+.welcome-box {
+    background-color: #dce7ff;
+    border-left: 6px solid #4a74d9;
+}
+
+/* Three info boxes */
+.info-box {
+    background-color: white;
+    border: 1px solid #d0d7e6;
+}
+
+.info-box h3 {
+    color: #2c3e8c;
+}
+
+/* Fun fact styling */
+#funFact {
+    font-weight: bold;
+    color: #4a74d9;
+}

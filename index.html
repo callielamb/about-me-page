@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me - Callie</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body onload="fadeIn()">
+
+    <header class="navbar bg-light py-3 mb-4">
+        <div class="container-fluid d-flex justify-content-between">
+            <h1 class="h3 mb-0">About Me</h1>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome -->
+        <div class="welcome-box p-4 mb-4 rounded shadow-sm text-center">
+            <h2>Welcome to my page!</h2>
+            <p>Hi, I'm Callie Lambourne. Here's a little about me.</p>
+        </div>
+
+        <!-- Three Columns of info -->
+        <div class="row g-4 about-box">
+            <div class="col-md-4">
+                <div class="info-box p-3 rounded shadow-sm h-100">
+                    <h3>Education</h3>
+                    <p>I’m majoring in Communication Disorders and minoring in Computer Science. 
+                        The plan is to get my master’s and become a speech therapist. 
+                        I’m taking cybersecurity because I wanted to see how much I’d like the field. 
+                        I  really like the projects I’ve done in my coding classes because they've pushed me to keep coding even when it sucked.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-box p-3 rounded shadow-sm h-100">
+                    <h3>Family</h3>
+                    <p>I’m one of four kids. 
+                        I have an older brother at BYU studying pre‑med, 
+                        and a younger brother and sister who are both still in high school.
+                        I grew up about 25 minutes from Disney World, so going to the parks was just normal life. 
+                        We also have two dogs, Grizzly and Yeti, and Grizzly is definitely my favorite
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-box p-3 rounded shadow-sm h-100">
+                    <h3>Hobbies</h3>
+                    <p>I’m into a little bit of everything:
+                         swing dancing, sports (both watching and playing), video games, crafts, going to the gym, board games, movies, and honestly whatever my friends are doing. 
+                         </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fun Fact Button :) -->
+        <div class="text-center mt-5">
+            <button class="btn btn-primary" onclick="showFact()">Click for a fun fact</button>
+            <p id="funFact" class="mt-3" style="display:none;">
+                I once built a multiplayer drawing game from scratch! (for CS260)
+            </p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light py-2 mt-5">
+        <div class="container text-center">
+            <hr />
+            <p>Created by Callie Lambourne</p>
+        </div>
+    </footer>
+
+    <!--JavaScript addition-->
+    <script>
+    function fadeIn() {
+        document.querySelector(".about-box").classList.add("fade-in");
+        document.querySelector(".welcome-box").classList.add("fade-in");
+    }
+
+    const funFacts = [
+        "I’m a pretty good problem solver. I once took apart and reset our front door lock",
+        "I can speak ASL",
+        "I’ve watched all 15 seasons of Supernatural twice.",
+        "Hot take: I don't like soda",
+        "I’ve been to Iceland, seen the northern lights, hiked a glacier, and snowmobiled on an active volcano",
+        "I’ve been swing dancing for over two years",
+        "I play way too much Red Dead Redemption 2",
+        "My dog Yeti can escape his crate by lifting the lock with his tongue"
+    ];
+
+    let factIndex = 0;
+
+    function showFact() {
+        const factElement = document.getElementById("funFact");
+        factElement.style.display = "block";
+        factElement.textContent = funFacts[factIndex];
+
+        factIndex = (factIndex + 1) % funFacts.length;
+    }
+</script>
+
+</body>
+</html>
